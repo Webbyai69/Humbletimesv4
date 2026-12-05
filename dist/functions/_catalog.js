@@ -2,7 +2,7 @@
 export const FREE_SHIP_CENTS = 6000;
 export const SHIP_IE_CENTS = 500;
 export const SHIP_EU_CENTS = 995;
-export const STOCK_VERSION = '945bbdda75a8'; // changes whenever the stock numbers change → live KV stock is re-seeded
+export const STOCK_VERSION = '3f3c9fb96a9b'; // changes whenever the stock numbers change → live KV stock is re-seeded
 export const CATALOG = {
  "ht-jersey": {
   "name": "The Jersey",
@@ -24,6 +24,44 @@ export const CATALOG = {
    "2XL": 1
   },
   "image": "/images/ht-jersey-1.png"
+ },
+ "zip-hoodie-beige": {
+  "name": "Heavyweight Zip Up Hoodie | Sand Beige",
+  "price": 5000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "stock": {
+   "S": 2,
+   "M": 4,
+   "L": 3,
+   "XL": 1,
+   "2XL": 1
+  },
+  "image": "/images/zip-hoodie-beige-1.jpg"
+ },
+ "zip-hoodie-charcoal": {
+  "name": "Heavyweight Zip Up Hoodie | Charcoal Grey",
+  "price": 5000,
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "2XL"
+  ],
+  "stock": {
+   "S": 2,
+   "M": 3,
+   "L": 2,
+   "XL": 3,
+   "2XL": 1
+  },
+  "image": "/images/zip-hoodie-charcoal-1.jpg"
  },
  "windbreaker": {
   "name": "The Windbreaker",
